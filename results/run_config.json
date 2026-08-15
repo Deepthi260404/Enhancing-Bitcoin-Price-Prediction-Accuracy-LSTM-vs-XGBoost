@@ -1,0 +1,13 @@
+{
+  "start": "2015-01-01",
+  "end": null,
+  "window": 30,
+  "n_features": 27,
+  "train_rows": 2956,
+  "val_rows": 633,
+  "test_rows": 634,
+  "test_start": "2024-11-19",
+  "test_end": "2026-08-14",
+  "blend_weight_lstm": 0.30000000000000004,
+  "lstm_vs_xgb_paired_t_p_value": 0.833934014981698
+}

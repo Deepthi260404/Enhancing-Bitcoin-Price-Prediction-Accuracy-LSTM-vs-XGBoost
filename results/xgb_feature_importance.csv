@@ -1,0 +1,16 @@
+,gain
+sma_ratio5,0.062295765
+bb_position,0.046361357
+logret,0.04485627
+sma_ratio21,0.044601504
+rsi14,0.041747455
+sma_ratio10,0.041562837
+ret_mean5,0.041288715
+macd_signal,0.040255282
+macd,0.0400951
+volatility10,0.039948188
+volatility5,0.037689235
+logret_lag6,0.03682466
+logret_lag3,0.036695864
+ret_mean21,0.036516007
+ret_mean10,0.03614725
